@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OwlOS: router operating system for WISPs</title>
-  <meta name="description" content="OwlOS is a router operating system based on OpenWrt, with PPPoE and hotspot subscriber management, voucher billing and a modern web interface.">
+  <title>OwlOS: router OS for ISPs, small businesses and homes</title>
+  <meta name="description" content="OwlOS is a family of router operating systems based on OpenWrt, with editions for ISPs and WISPs, hotspot businesses and homes.">
   <link rel="canonical" href="https://www.owlos.dev/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OwlOS">
   <meta property="og:url" content="https://www.owlos.dev/">
-  <meta property="og:title" content="OwlOS: router operating system for WISPs">
-  <meta property="og:description" content="PPPoE and hotspot subscriber management, voucher billing and a modern web interface, based on OpenWrt.">
+  <meta property="og:title" content="OwlOS: router OS for ISPs, small businesses and homes">
+  <meta property="og:description" content="Three editions based on OpenWrt: OSR for ISPs and WISPs, MSR for hotspots and business, and UI for homes.">
   <meta property="og:image" content="https://www.owlos.dev/images/link-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="OwlOS logo with the words: Run your WISP from the router.">
+  <meta property="og:image:alt" content="OwlOS logo with the words: One router OS ecosystem for ISPs, small businesses and homes.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#030916">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -28,6 +28,7 @@
   <header class="wrap top">
     <a class="logo" href="/"><img src="/images/owlos-logo.webp" width="720" height="219" alt="OwlOS home"></a>
     <nav aria-label="Main">
+      <a href="#editions">Editions</a>
       <a href="#features">Features</a>
       <a href="#hardware">Routers</a>
       <a href="#trial">Contact</a>
@@ -37,15 +38,15 @@
   <main id="main">
     <section class="wrap hero">
       <div>
-        <h1>Run your WISP from the router.</h1>
-        <p class="lead">OwlOS is a router operating system based on OpenWrt 25.12. Manage PPPoE subscribers, sell hotspot vouchers and configure the network from a modern web interface.</p>
+        <h1>One router OS ecosystem for ISPs, small businesses and homes.</h1>
+        <p class="lead">Built on OpenWrt 25.12 with modern management, layered security and dependable performance, from ISP core routing to a home network that's easy to run.</p>
         <p class="actions">
-          <a class="button" href="mailto:support@owlos.dev?subject=OwlOS%20trial%20request&amp;body=Router%20model%3A%0ANumber%20of%20subscribers%3A%0A">Request a trial</a>
-          <a class="quiet" href="#hardware">See supported routers</a>
+          <a class="button" href="mailto:support@owlos.dev?subject=OwlOS%20trial%20request&amp;body=Edition%20(OSR%2C%20MSR%20or%20UI)%3A%0ARouter%20model%3A%0ANumber%20of%20users%20or%20subscribers%3A%0A">Request a trial</a>
+          <a class="quiet" href="#editions">Compare editions</a>
         </p>
       </div>
 
-      <svg class="diagram" viewBox="0 0 440 400" role="img" aria-label="The internet connects to a router running OwlOS, which serves PPPoE subscribers and hotspot guests who sign in with vouchers.">
+      <svg class="diagram" viewBox="0 0 440 400" role="img" aria-label="The internet connects to an ISP running OwlOS-OSR, which serves hotspots and businesses running OwlOS-MSR and homes running OwlOS-UI.">
         <g class="lines">
           <path d="M220 62V134"/>
           <path d="M220 236V272Q220 288 204 288H121Q105 288 105 304V318"/>
@@ -59,15 +60,45 @@
         <rect class="node" x="145" y="14" width="150" height="48" rx="10"/>
         <text x="220" y="44">Internet</text>
         <rect class="router" x="80" y="134" width="280" height="102" rx="14"/>
-        <text class="strong" x="220" y="181">Router with OwlOS</text>
-        <text class="dim" x="220" y="209">Subscribers, vouchers, web UI</text>
+        <text class="strong" x="220" y="181">OwlOS-OSR</text>
+        <text class="dim" x="220" y="209">ISP and WISP routing</text>
         <rect class="node" x="10" y="318" width="190" height="70" rx="10"/>
-        <text x="105" y="348">Subscribers</text>
-        <text class="dim" x="105" y="371">PPPoE</text>
+        <text x="105" y="348">OwlOS-MSR</text>
+        <text class="dim" x="105" y="371">Hotspots and business</text>
         <rect class="node" x="240" y="318" width="190" height="70" rx="10"/>
-        <text x="335" y="348">Hotspot guests</text>
-        <text class="dim" x="335" y="371">Vouchers</text>
+        <text x="335" y="348">OwlOS-UI</text>
+        <text class="dim" x="335" y="371">Home</text>
       </svg>
+    </section>
+
+    <section class="wrap" id="editions">
+      <h2>Three editions</h2>
+      <div class="editions">
+        <article>
+          <h3>OwlOS-OSR</h3>
+          <p class="full-name">Open Service Router</p>
+          <p class="for">Enterprise and ISP routing</p>
+          <p>For ISPs and WISPs that need service-scale routing, customer management and stable day-to-day operation.</p>
+          <p>Support for the router's LCD, SFP and SFP OLT provisioning is in active development.</p>
+          <p class="target"><span>Current router</span> MikroTik RB3011UiAS-RM</p>
+        </article>
+        <article>
+          <h3>OwlOS-MSR</h3>
+          <p class="full-name">Micro Service Router</p>
+          <p class="for">Hotspots, vouchers and <span class="nowrap">multi-service</span></p>
+          <p>For neighborhood networks (RT/RW Net), voucher hotspots, businesses and power users.</p>
+          <p>Earn from your network with an nftables-based captive portal, vouchers and PPPoE and hotspot management, or use it as a full-featured router.</p>
+          <p class="target"><span>Current router</span> Lite-On WPX8324 (Wi-Fi 6)</p>
+        </article>
+        <article>
+          <h3>OwlOS-UI</h3>
+          <p class="full-name">Home router</p>
+          <p class="for">Simple home networking</p>
+          <p>For families who want a clean, friendly interface.</p>
+          <p>Anyone can manage Wi-Fi, connected devices and bandwidth priority without the hassle.</p>
+          <p class="target"><span>Supported routers</span> <a href="mailto:support@owlos.dev?subject=OwlOS-UI%20supported%20routers">Ask us which routers work</a></p>
+        </article>
+      </div>
     </section>
 
     <section class="wrap" id="features">
@@ -107,10 +138,10 @@
 
     <section class="trial" id="trial">
       <div class="wrap">
-        <h2>Try OwlOS on your router</h2>
-        <p class="intro">To request a trial or a license, email us your router model and how many subscribers you serve.</p>
+        <h2>Ready to improve your network's performance?</h2>
+        <p class="intro">Choose the OwlOS edition that fits the size of your deployment, or contact our developers about the device roadmap and licensing.</p>
         <p class="actions">
-          <a class="button" href="mailto:support@owlos.dev?subject=OwlOS%20trial%20request&amp;body=Router%20model%3A%0ANumber%20of%20subscribers%3A%0A">Request a trial</a>
+          <a class="button" href="mailto:support@owlos.dev?subject=OwlOS%20trial%20request&amp;body=Edition%20(OSR%2C%20MSR%20or%20UI)%3A%0ARouter%20model%3A%0ANumber%20of%20users%20or%20subscribers%3A%0A">Request a trial</a>
           <a class="quiet" href="mailto:support@owlos.dev">support@owlos.dev</a>
         </p>
       </div>
