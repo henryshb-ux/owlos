@@ -1,5 +1,5 @@
 {
-  "name": "owlos-landing",
+  "name": "owlos",
   "compatibility_date": "2026-12-23",
   // Only files inside ./public are published to the website.
   "assets": {
