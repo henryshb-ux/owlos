@@ -3,7 +3,8 @@
   "compatibility_date": "2026-12-23",
   // Only files inside ./public are published to the website.
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "not_found_handling": "404-page"
   },
   // Required for Cloudflare to build previews of pull requests. It can stay empty.
   "previews": {}
