@@ -64,6 +64,8 @@ h2 { font-size: clamp(1.875rem, 4vw, 2.5rem); font-weight: 650; }
 .diagram .strong { font-size: 23px; font-weight: 700; }
 .diagram .dim { fill: var(--muted); font-size: 16px; font-weight: 400; }
 
+.missing { padding-block: 4.5rem 6.5rem; }
+
 /* Sections */
 #features { padding-block: 0 5rem; }
 .features { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; margin: 2.5rem 0 0; }
