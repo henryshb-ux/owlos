@@ -30,7 +30,7 @@
     <nav aria-label="Main">
       <a href="#editions">Editions</a>
       <a href="#features">Features</a>
-      <a href="#hardware">Routers</a>
+      <a href="#downloads">Download</a>
       <a href="#trial">Contact</a>
     </nav>
   </header>
@@ -81,6 +81,7 @@
           <p>For ISPs and WISPs that need service-scale routing, customer management and stable day-to-day operation.</p>
           <p>Support for the router's LCD, SFP and SFP OLT provisioning is in active development.</p>
           <p class="target"><span>Current router</span> MikroTik RB3011UiAS-RM</p>
+          <p class="get"><a href="#download-osr">Download firmware</a></p>
         </article>
         <article>
           <h3>OwlOS-MSR</h3>
@@ -89,6 +90,7 @@
           <p>For neighborhood networks (RT/RW Net), voucher hotspots, businesses and power users.</p>
           <p>Earn from your network with an nftables-based captive portal, vouchers and PPPoE and hotspot management, or use it as a full-featured router.</p>
           <p class="target"><span>Current router</span> Lite-On WPX8324 (Wi-Fi 6)</p>
+          <p class="get"><a href="#download-msr">Download firmware</a></p>
         </article>
         <article>
           <h3>OwlOS-UI</h3>
@@ -97,6 +99,7 @@
           <p>For families who want a clean, friendly interface.</p>
           <p>Anyone can manage Wi-Fi, connected devices and bandwidth priority without the hassle.</p>
           <p class="target"><span>Current router</span> Lite-On WP8722-BT</p>
+          <p class="get"><a href="#download-ui">Download firmware</a></p>
         </article>
       </div>
     </section>
@@ -123,17 +126,35 @@
       </dl>
     </section>
 
-    <section class="wrap" id="hardware">
-      <h2>Supported routers</h2>
-      <p class="intro">Firmware downloads are coming soon to dl.owlos.dev.</p>
-      <table>
-        <thead><tr><th scope="col">Router</th><th scope="col">Edition</th><th scope="col">Firmware</th></tr></thead>
-        <tbody>
-          <tr><th scope="row"><span>MikroTik</span> RB3011UiAS-RM</th><td>OSR</td><td>Coming soon</td></tr>
-          <tr><th scope="row"><span>Lite-On</span> WPX8324</th><td>MSR</td><td>Coming soon</td></tr>
-          <tr><th scope="row"><span>Lite-On</span> WP8722-BT</th><td>UI</td><td>Coming soon</td></tr>
-        </tbody>
-      </table>
+    <section class="wrap" id="downloads">
+      <h2>Supported routers and firmware</h2>
+      <p class="intro">Use only the files made for your exact router model. Initramfs runs from memory and is used for a first install. Sysupgrade installs OwlOS to the router's storage or updates it.</p>
+      <ul class="downloads">
+        <li id="download-osr">
+          <div>
+            <h3><span>MikroTik</span> RB3011UiAS-RM</h3>
+            <p>OwlOS-OSR</p>
+          </div>
+          <p><a href="https://dl.owlos.dev/osr/OWL_OSR_v1.26-Build_12057-signed.bin" aria-label="Download sysupgrade firmware for RB3011UiAS-RM">Sysupgrade</a> <span>v1.26 build 12057, 20.6 MB</span></p>
+          <p><a href="https://dl.owlos.dev/osr/openwrt-ipq806x-mikrotik-mikrotik_rb3011uias-rm-initramfs-kernel.bin" aria-label="Download initramfs firmware for RB3011UiAS-RM">Initramfs</a> <span>17.0 MB</span></p>
+        </li>
+        <li id="download-msr">
+          <div>
+            <h3><span>Lite-On</span> WPX8324</h3>
+            <p>OwlOS-MSR</p>
+          </div>
+          <p><a href="https://dl.owlos.dev/v0.5/owlos-0.5.70-ipq50xx-liteon_wpx8324-squashfs-sysupgrade.bin" aria-label="Download sysupgrade firmware for WPX8324">Sysupgrade</a> <span>v0.5.70, 34.8 MB</span></p>
+          <p><a href="https://dl.owlos.dev/v0.5/owlos-0.5.59-ipq50xx-liteon_wpx8324-initramfs-kernel.bin" aria-label="Download initramfs firmware for WPX8324">Initramfs</a> <span>v0.5.59, 5.1 MB</span></p>
+        </li>
+        <li id="download-ui">
+          <div>
+            <h3><span>Lite-On</span> WP8722-BT</h3>
+            <p>OwlOS-UI</p>
+          </div>
+          <p><a href="https://dl.owlos.dev/ui/owlos-0.5.19-ath79-generic-liteon_wp8722-bt-squashfs-sysupgrade.bin" aria-label="Download sysupgrade firmware for WP8722-BT">Sysupgrade</a> <span>v0.5.19, 11.2 MB</span></p>
+          <p><a href="https://dl.owlos.dev/ui/owlos-0.5.19-ath79-generic-liteon_wp8722-bt-initramfs-kernel.bin" aria-label="Download initramfs firmware for WP8722-BT">Initramfs</a> <span>v0.5.19, 10.6 MB</span></p>
+        </li>
+      </ul>
       <p class="other-router">Have a different router? <a href="mailto:support@owlos.dev?subject=OwlOS%20router%20support%20request&amp;body=Router%20model%3A%0A">Ask us to support it</a></p>
     </section>
 
