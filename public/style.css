@@ -74,11 +74,20 @@ h3 { margin: 0; font-size: 1.75rem; font-weight: 700; line-height: 1.2; letter-s
 .editions p { margin: .75rem 0 0; color: var(--muted); }
 .editions .full-name { margin-top: .15rem; font-size: 1rem; }
 .editions .for { margin-top: 1.25rem; color: var(--text); font-size: 1.25rem; font-weight: 600; line-height: 1.35; }
+.get { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
 .editions .target { margin-top: auto; padding-top: 1.5rem; color: var(--text); }
 .nowrap { white-space: nowrap; }
 .target span { display: block; color: var(--muted); font-size: 1rem; }
 
 #features { padding-block: 0 5rem; }
+#demo { padding-block: 0 5.5rem; scroll-margin-top: 1.5rem; }
+.demo { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 2.5rem 4rem; padding: 3rem; border-radius: 16px; background: var(--panel); }
+.login { margin: 0 0 1.75rem; }
+.login div { display: grid; grid-template-columns: 6.5rem 1fr; align-items: baseline; padding-block: .6rem; border-bottom: 1px solid var(--line); }
+.login dt { color: var(--muted); font-size: 1rem; font-weight: 400; }
+.login dd { margin: 0; color: var(--text); font: 1.125rem/1.5 ui-monospace, Consolas, Menlo, monospace; user-select: all; }
+.demo .button { display: inline-block; }
+
 .features { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; margin: 2.5rem 0 0; }
 .features div { padding-block: 1.75rem; border-top: 1px solid var(--line); }
 dt { font-size: 1.375rem; font-weight: 650; line-height: 1.3; }
@@ -106,10 +115,11 @@ footer p { margin: 0; }
 
 @media (max-width: 52rem) {
   .hero { grid-template-columns: minmax(0, 1fr); gap: 3rem; padding-block: 2.5rem 4.5rem; }
-  .editions, .features { grid-template-columns: minmax(0, 1fr); }
+  .demo { padding: 2rem 1.5rem; }
+  .editions, .features, .demo { grid-template-columns: minmax(0, 1fr); }
   .downloads li { grid-template-columns: 1fr 1fr; align-items: start; }
   .downloads li div { grid-column: 1 / -1; }
-  #editions, #features, #downloads { padding-bottom: 3.5rem; }
+  #editions, #demo, #features, #downloads { padding-bottom: 3.5rem; }
   .trial .wrap { padding-block: 4rem 5rem; }
 }
 @media (max-width: 30rem) {
