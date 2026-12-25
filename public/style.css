@@ -89,7 +89,8 @@ h3 { margin: 0; font-size: 1.75rem; font-weight: 700; line-height: 1.2; letter-s
 .login div { display: grid; grid-template-columns: 6.5rem 1fr; align-items: baseline; padding-block: .6rem; border-bottom: 1px solid var(--line); }
 .login dt { color: var(--muted); font-size: 1rem; font-weight: 400; }
 .login dd { margin: 0; color: var(--text); font: 1.125rem/1.5 ui-monospace, Consolas, Menlo, monospace; user-select: all; }
-.demo .button { display: inline-block; }
+.demo .open { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; }
+.demo .button { flex: 1 0 auto; text-align: center; }
 
 .features { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; margin: 2.5rem 0 0; }
 .features div { padding-block: 1.75rem; border-top: 1px solid var(--line); }
