@@ -1,10 +1,16 @@
 {
   "name": "owlos",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-23",
-  // Only files inside ./public are published to the website.
+  // Lets the script read latest.json from dl.owlos.dev, which is in the same Cloudflare zone.
+  "compatibility_flags": ["global_fetch_strictly_public"],
   "assets": {
+    // Only files inside ./public are published to the website.
     "directory": "./public",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // The script only runs for the two home pages. Everything else is served directly.
+    "run_worker_first": ["/", "/id/"]
   },
   // Required for Cloudflare to build previews of pull requests. It can stay empty.
   "previews": {}
