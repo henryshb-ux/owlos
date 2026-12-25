@@ -4,6 +4,8 @@ Landing page for [www.owlos.dev](https://www.owlos.dev), hosted on Cloudflare Wo
 
 - Website files go in `public/`. Everything in that folder is published, and nothing outside it is.
 - The site has two languages: English in `public/index.html` and Indonesian in `public/id/index.html`. Change both when you edit the content.
+- `src/index.js` updates the OwlOS-OSR and OwlOS-MSR sysupgrade links from `osr/latest.json` and `v0.5/latest.json` on `dl.owlos.dev`. If one can't be read, visitors get the link written in the HTML.
+- Initramfs links and the OwlOS-UI links are fixed. Change them in both HTML files.
 - `wrangler.jsonc` holds the Cloudflare deploy settings.
 - Don't add firmware images here. They are hosted on `dl.owlos.dev`.
 
