@@ -13,6 +13,7 @@
   --muted: #a9b8cd;
   --blue: #0a9bff;
   --cyan: #29cfff;
+  --full: #ffb547;
   color-scheme: dark;
 }
 
@@ -82,6 +83,60 @@ h3 { margin: 0; font-size: 1.75rem; font-weight: 700; line-height: 1.2; letter-s
 .nowrap { white-space: nowrap; }
 .target span { display: block; color: var(--muted); font-size: 1rem; }
 
+/* OwlOS Smart Rate */
+#smart-rate { padding-block: 0 5.5rem; scroll-margin-top: 1.5rem; }
+#smart-rate .intro { max-width: 42rem; }
+.rate-stage { display: none; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem 4rem; margin-top: 2.5rem; }
+.is-ready .rate-stage { display: grid; }
+.rate-stage svg { display: block; width: 100%; max-width: 32rem; margin-inline: auto; }
+.rate-stage path { fill: none; }
+.rate-stage text { fill: var(--text); font-size: 16px; font-weight: 550; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.rate-stage .strong { font-size: 21px; font-weight: 700; }
+.rate-stage .dim { fill: var(--muted); font-weight: 400; }
+.rate-stage .small { font-size: 15px; }
+.rate-stage .start { text-anchor: start; }
+.rate-stage .end { text-anchor: end; }
+.rate-route { stroke: var(--line); stroke-width: 2; stroke-dasharray: 1; }
+.rate-flow { stroke: var(--cyan); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 5 33; }
+.rate-flow.heavy { stroke-dasharray: 5 13; }
+.is-new .rate-flow { stroke: var(--text); }
+.is-new .rate-route { stroke: #6d82a3; }
+.is-new .node { fill: var(--text); stroke: var(--text); }
+.rate-stage .is-new text { fill: var(--night); }
+.rate-wan .rate-state { fill: var(--cyan); }
+.rate-track { fill: var(--line); }
+.rate-bar { fill: var(--cyan); }
+.rate-tick { stroke: var(--text); stroke-width: 1.5; }
+.rate-wan.is-saturated .node { stroke: var(--full); stroke-width: 2; }
+.rate-wan.is-saturated .rate-state { fill: var(--full); }
+.rate-wan.is-saturated .rate-bar { fill: var(--full); }
+.rate-pulse { fill: none; stroke: var(--cyan); stroke-width: 3; }
+.rate-stage .rate-message { fill: var(--muted); font-weight: 400; opacity: 0; }
+.rate-stage .rate-message.is-shown { opacity: 1; }
+.rate-axis { stroke: var(--line); stroke-width: 1.5; }
+.rate-threshold { stroke: #5b7193; stroke-dasharray: 3 5; }
+.rate-hold rect { fill: var(--full); opacity: .22; }
+.rate-clear rect { fill: var(--cyan); opacity: .16; }
+.rate-line-1 { stroke: var(--cyan); stroke-width: 3; stroke-linejoin: round; }
+.rate-line-2 { stroke: #7489a8; stroke-width: 2; }
+.rate-samples { stroke: var(--muted); stroke-width: 4; stroke-linecap: round; }
+.rate-head { fill: var(--cyan); stroke: var(--night); stroke-width: 2; }
+.rate-head.is-saturated { fill: var(--full); }
+.rate-span { fill: #123a5e; }
+.rate-span.is-saturated { fill: var(--full); }
+.rate-stage .on-span.is-saturated { fill: var(--night); }
+.rate-dwell path { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 1; }
+.rate-controls { display: flex; align-items: center; gap: 1rem; max-width: 32rem; margin: 1.25rem auto 0; color: var(--muted); font-size: 1rem; }
+.rate-toggle { min-width: 5.5rem; padding: .5rem 1rem; border: 1px solid #5b7193; border-radius: 10px; background: none; color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
+.rate-toggle:hover { border-color: var(--cyan); color: var(--cyan); }
+.rate-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin: 2.5rem 0 0; padding: 0; list-style: none; counter-reset: step; }
+.rate-steps button { position: relative; display: flex; gap: .3em; width: 100%; padding: 1rem 0 0; border: 0; border-top: 2px solid var(--line); background: none; color: var(--text); font: inherit; font-size: 1.25rem; font-weight: 650; line-height: 1.3; text-align: left; cursor: pointer; }
+.rate-steps button::before { counter-increment: step; content: counter(step) "."; }
+.rate-steps button::after { content: ""; position: absolute; inset: -2px 0 auto; height: 2px; background: var(--cyan); transform: scaleX(var(--progress, 0)); transform-origin: left; }
+.rate-steps button:hover, .is-ready .rate-steps [aria-current] { color: var(--cyan); }
+.rate-steps p { margin: .5rem 0 0; color: var(--muted); font-size: 1rem; }
+.rate-foot { margin: 1.75rem 0 0; color: var(--muted); font-size: 1rem; }
+
 #features { padding-block: 0 5rem; }
 #demo { padding-block: 0 5.5rem; scroll-margin-top: 1.5rem; }
 .demo { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2.5rem 2rem; padding: 3rem; border-radius: 16px; background: var(--panel); }
@@ -130,7 +185,14 @@ footer p { margin: 0; }
   .editions, .features, .demo { grid-template-columns: minmax(0, 1fr); }
   .downloads li { grid-template-columns: 1fr 1fr; align-items: start; }
   .downloads li div { grid-column: 1 / -1; }
-  #editions, #demo, #features, #downloads { padding-bottom: 3.5rem; }
+  #editions, #smart-rate, #demo, #features, #downloads { padding-bottom: 3.5rem; }
+  .rate-stage { grid-template-columns: minmax(0, 1fr); }
+  .rate-steps { grid-template-columns: 1fr 1fr; gap: 1.25rem 1.5rem; margin-top: 2rem; }
+  /* Only the current step's text is shown, below all four titles, so it stays next to the animation. */
+  .is-ready .rate-steps li { display: contents; }
+  .is-ready .rate-steps button { font-size: 1.125rem; }
+  .is-ready .rate-steps p { grid-area: 3 / 1 / 4 / -1; margin: 0; visibility: hidden; }
+  .is-ready .rate-steps [aria-current] + p { visibility: visible; }
   .trial .wrap { padding-block: 4rem 5rem; }
 }
 @media (max-width: 40rem) {

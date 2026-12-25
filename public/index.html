@@ -26,6 +26,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/smart-rate.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -109,6 +110,108 @@
           <p class="get"><a href="#download-ui">Download firmware</a></p>
         </article>
       </div>
+    </section>
+
+    <section class="wrap" id="smart-rate">
+      <h2>OwlOS Smart Rate</h2>
+      <p class="intro">When one internet line fills up, OwlOS sends new connections over a line that still has room. Games, calls and downloads already running aren't cut off.</p>
+      <div class="rate-stage" data-normal="Normal" data-saturated="Saturated">
+        <svg class="rate-network" viewBox="0 0 440 396" role="img" aria-label="Animation: devices connect through OwlOS Smart Rate to two internet lines, WAN 1 and WAN 2. When a download fills WAN 1, new connections go to WAN 2 while the game and the download stay on WAN 1.">
+          <g data-connection="game">
+            <path class="rate-route" pathLength="1" d="M48 330C48 290 120 300 120 254V188C120 150 80 160 80 122"/>
+            <path class="rate-flow" data-speed="-55" d="M48 330C48 290 120 300 120 254V188C120 150 80 160 80 122"/>
+          </g>
+          <g data-connection="download">
+            <path class="rate-route" pathLength="1" d="M134 330C134 290 160 300 160 254V188C160 150 140 160 140 122"/>
+            <path class="rate-flow heavy" data-speed="85" d="M134 330C134 290 160 300 160 254V188C160 150 140 160 140 122"/>
+          </g>
+          <g class="is-new" data-connection="new-3">
+            <path class="rate-route" pathLength="1" d="M134 330C134 290 160 300 160 254V188C160 150 140 160 140 122"/>
+            <path class="rate-flow" data-speed="-55" d="M134 330C134 290 160 300 160 254V188C160 150 140 160 140 122"/>
+          </g>
+          <g data-connection="video">
+            <path class="rate-route" pathLength="1" d="M220 330C220 290 250 300 250 254V188C250 150 280 160 280 122"/>
+            <path class="rate-flow" data-speed="-55" d="M220 330C220 290 250 300 250 254V188C250 150 280 160 280 122"/>
+          </g>
+          <g class="is-new" data-connection="new-1">
+            <path class="rate-route" pathLength="1" d="M306 330C306 290 290 300 290 254V188C290 150 330 160 330 122"/>
+            <path class="rate-flow" data-speed="-55" d="M306 330C306 290 290 300 290 254V188C290 150 330 160 330 122"/>
+          </g>
+          <g class="is-new" data-connection="new-2">
+            <path class="rate-route" pathLength="1" d="M392 330C392 290 330 300 330 254V188C330 150 380 160 380 122"/>
+            <path class="rate-flow" data-speed="-55" d="M392 330C392 290 330 300 330 254V188C330 150 380 160 380 122"/>
+          </g>
+          <g class="rate-wan" data-wan="1">
+            <rect class="node" x="8" y="10" width="204" height="112" rx="12"/>
+            <text class="start strong" x="24" y="42">WAN 1</text>
+            <text class="end rate-state" x="196" y="42"></text>
+            <text class="start rate-amount" x="24" y="72"></text>
+            <rect class="rate-track" x="24" y="88" width="172" height="12" rx="3"/>
+            <rect class="rate-bar" x="24" y="88" width="0" height="12" rx="3"/>
+            <path class="rate-tick" d="M127.2 84v20M161.6 84v20"/>
+          </g>
+          <g class="rate-wan" data-wan="2">
+            <rect class="node" x="228" y="10" width="204" height="112" rx="12"/>
+            <text class="start strong" x="244" y="42">WAN 2</text>
+            <text class="end rate-state" x="416" y="42"></text>
+            <text class="start rate-amount" x="244" y="72"></text>
+            <rect class="rate-track" x="244" y="88" width="172" height="12" rx="3"/>
+            <rect class="rate-bar" x="244" y="88" width="0" height="12" rx="3"/>
+            <path class="rate-tick" d="M347.2 84v20M381.6 84v20"/>
+          </g>
+          <rect class="rate-pulse" x="60" y="178" width="320" height="86" rx="18"/>
+          <rect class="router" x="66" y="184" width="308" height="74" rx="14"/>
+          <text class="strong" x="220" y="216">OwlOS Smart Rate</text>
+          <text class="rate-message" x="220" y="241">Reading the SQM limits</text>
+          <text class="rate-message" x="220" y="241">Measuring every 2 s</text>
+          <text class="rate-message" x="220" y="241">mwan3 rebalance</text>
+          <text class="rate-message" x="220" y="241">Waiting for WAN 1 to settle</text>
+          <text class="rate-message" x="220" y="241">WAN 1 is back in use</text>
+          <g data-device="game"><rect class="node" x="8" y="330" width="80" height="44" rx="9"/><text class="small" x="48" y="357">Game</text></g>
+          <g data-device="download"><rect class="node" x="94" y="330" width="80" height="44" rx="9"/><text class="small" x="134" y="357">Download</text></g>
+          <g class="is-new" data-device="new-3"><rect class="node" x="94" y="330" width="80" height="44" rx="9"/><text class="small" x="134" y="357">New</text></g>
+          <g data-device="video"><rect class="node" x="180" y="330" width="80" height="44" rx="9"/><text class="small" x="220" y="357">Video</text></g>
+          <g class="is-new" data-device="new-1"><rect class="node" x="266" y="330" width="80" height="44" rx="9"/><text class="small" x="306" y="357">New</text></g>
+          <g class="is-new" data-device="new-2"><rect class="node" x="352" y="330" width="80" height="44" rx="9"/><text class="small" x="392" y="357">New</text></g>
+        </svg>
+        <div>
+          <svg class="rate-chart" viewBox="0 0 440 324" role="img" aria-label="Chart of the load on WAN 1 over time. It is marked saturated after 3 seconds above 80% and returns to normal after 10 seconds below 60%.">
+            <defs><clipPath id="rate-reveal"><rect width="440" height="324"/></clipPath></defs>
+            <text class="start" x="44" y="18">Load</text>
+            <path class="rate-line-1" d="M110 13h22"/>
+            <text class="start" x="139" y="18">WAN 1</text>
+            <path class="rate-line-2" d="M206 13h22"/>
+            <text class="start" x="235" y="18">WAN 2</text>
+            <g class="rate-hold"><rect x="131.5" y="52" height="200"/><text x="144.6" y="44">3 s</text></g>
+            <g class="rate-clear"><rect x="271.5" y="52" height="200"/><text x="315.3" y="44">10 s</text></g>
+            <path class="rate-threshold" d="M44 92H429M44 132H429"/>
+            <path class="rate-axis" d="M44 252H429"/>
+            <text class="dim end" x="38" y="97">80%</text>
+            <text class="dim end" x="38" y="137">60%</text>
+            <g clip-path="url(#rate-reveal)">
+              <path class="rate-line-2" data-line="2"/>
+              <path class="rate-samples"/>
+              <path class="rate-line-1" data-line="1"/>
+              <rect class="rate-span" x="79" y="262" width="77.8" height="26" rx="5"/>
+              <rect class="rate-span is-saturated" x="158.8" y="262" width="199.3" height="26" rx="5"/>
+              <rect class="rate-span" x="360" y="262" width="69" height="26" rx="5"/>
+              <text class="on-span" x="118" y="280">Normal</text>
+              <text class="on-span is-saturated" x="258" y="280">Saturated</text>
+              <text class="on-span" x="394" y="280">Normal</text>
+            </g>
+            <circle class="rate-head" r="6"/>
+            <g class="rate-dwell"><path pathLength="1" d="M158.8 298H289"/><text x="224" y="318">min. 15 s</text></g>
+          </svg>
+          <p class="rate-controls"><button class="rate-toggle" type="button" data-play="Play" data-pause="Pause">Pause</button> <span>Simulated example</span></p>
+        </div>
+      </div>
+      <ol class="rate-steps">
+        <li><button type="button">Read the capacity</button><p>OwlOS takes each line's upload and download limits from your SQM/CAKE settings. If you don't use SQM, enter the limits yourself.</p></li>
+        <li><button type="button">Spot a full line</button><p>It measures throughput every 2 seconds and smooths out the spikes. A line above 80% for at least 3 seconds is marked saturated.</p></li>
+        <li><button type="button">Move new connections</button><p>New connections use the full line less, or not at all, depending on the mode you choose. Sessions already running stay connected.</p></li>
+        <li><button type="button">Return to normal</button><p>The line takes its full share again after 10 seconds below 60%. Status changes are at least 15 seconds apart, so traffic doesn't bounce back and forth.</p></li>
+      </ol>
+      <p class="rate-foot">Built on mwan3. The percentages and times are the defaults, and you can change them.</p>
     </section>
 
     <section class="wrap" id="demo">
